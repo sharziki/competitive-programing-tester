@@ -1,2 +1,4 @@
-# No external dependencies required - uses only Python standard library
+# External dependencies
+rich>=13.0.0
 # Python 3.6+ is required for f-strings and other features
+
